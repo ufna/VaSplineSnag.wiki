@@ -1,6 +1,6 @@
 Welcome to the VaSplineSnag wiki!
 
-* Lastest release: **[v1.0-rc1](https://github.com/ufna/VaSplineSnag/releases/tag/v1.0-r1)** (5 December 2015)
+* Lastest release: **[v1.0-rc1](https://github.com/ufna/VaSplineSnag/releases/tag/v1.0-rc1)** (5 December 2015)
 * Supported engine versions: **UE 4.9-4.10** (older version are not tested)
 
 ### Installation notes
