@@ -13,4 +13,4 @@ Welcome to the VaSplineSnag wiki!
 
 Check the **demo level** with few usage examples! ;)
 
-And here is the **GALLERY**: https://www.artstation.com/artwork/go8oL
+And here is the **gallery**: https://www.artstation.com/artwork/go8oL
